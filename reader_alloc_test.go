@@ -6,7 +6,7 @@ import (
 	"os"
 	"testing"
 
-	"github.com/jfreymuth/oggvorbis"
+	"github.com/dvoyni/oggvorbis"
 )
 
 // A streaming consumer calls Read for every voice every few milliseconds and

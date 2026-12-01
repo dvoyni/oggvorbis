@@ -1,7 +1,5 @@
-module github.com/jfreymuth/oggvorbis
+module github.com/dvoyni/oggvorbis
 
 go 1.15
 
-require github.com/jfreymuth/vorbis v1.0.2
-
-replace github.com/jfreymuth/vorbis => github.com/dvoyni/vorbis v1.0.3-0.20260921150454-ab3e6ce988a8
+require github.com/dvoyni/vorbis v1.0.3-0.20261201170708-7a8d05aca004

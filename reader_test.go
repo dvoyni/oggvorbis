@@ -7,7 +7,7 @@ import (
 	"os"
 	"testing"
 
-	"github.com/jfreymuth/oggvorbis"
+	"github.com/dvoyni/oggvorbis"
 )
 
 type reader struct {

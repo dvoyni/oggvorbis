@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/jfreymuth/oggvorbis"
+	"github.com/dvoyni/oggvorbis"
 )
 
 // These benchmarks run against testdata/long.ogg, a 20 s mono 44.1 kHz clip,
