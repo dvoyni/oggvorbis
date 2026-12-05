@@ -4,7 +4,7 @@ import (
 	"errors"
 	"io"
 
-	"github.com/dvoyni/vorbis"
+	"github.com/dvoyni/oggvorbis/vorbis"
 )
 
 // A Reader can read audio from an ogg/vorbis file.

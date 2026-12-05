@@ -3,7 +3,7 @@ package oggvorbis
 import (
 	"io"
 
-	"github.com/dvoyni/vorbis"
+	"github.com/dvoyni/oggvorbis/vorbis"
 )
 
 // Format contains information about the audio format of an ogg/vorbis file.
